@@ -1,0 +1,119 @@
+.low-stock-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 24px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+.low-stock-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.low-stock-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #142b45;
+    margin: 0 0 8px;
+}
+
+.low-stock-header p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+.low-stock-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    background: #fef3c7;
+    color: #d97706;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.low-stock-table-container {
+    overflow-x: auto;
+}
+
+.low-stock-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.low-stock-table th {
+    padding: 16px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.low-stock-table td {
+    padding: 18px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+.low-stock-table td:first-child {
+    font-weight: 600;
+    color: #142b45;
+}
+
+.low-stock-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.stock-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.stock-status.warning {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.stock-status.critical {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.low-stock-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.low-stock-footer a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #294b6d;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.low-stock-footer a:hover {
+    text-decoration: underline;
+}
+
+.low-stock-table td.low-stock-empty {
+    text-align: center;
+    padding: 32px;
+    color: #64748b;
+    font-weight: 400;
+}
